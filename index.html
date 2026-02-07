@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-links">
+                <a href="#about">About</a>
+                <a href="#advertising">Advertising</a>
+                <a href="#business">Business</a>
+                <a href="#howsearchworks">How Search works</a>
+            </div>
+            <div class="header-right">
+                <a href="#privacy">Privacy</a>
+                <a href="#terms">Terms</a>
+                <a href="#settings">Settings</a>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main">
+            <!-- Logo -->
+            <div class="logo-container">
+                <h1 class="google-logo">Google</h1>
+            </div>
+
+            <!-- Search Box -->
+            <div class="search-container">
+                <form class="search-form" onsubmit="handleSearch(event)">
+                    <div class="search-box-wrapper">
+                        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="m21 21-4.35-4.35"></path>
+                        </svg>
+                        <input 
+                            type="text" 
+                            id="searchInput" 
+                            class="search-input" 
+                            placeholder="Search Google or type a URL"
+                            autocomplete="off"
+                        >
+                        <svg class="voice-icon" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 15c1.66 0 3-1.34 3-3V6c0-1.66-1.34-3-3-3S9 4.34 9 6v6c0 1.66 1.34 3 3 3z"></path>
+                            <path d="M17 16.91c-1.48 1.46-3.51 2.36-5.7 2.36-2.02 0-3.82-.76-5.2-2M19 21H5"></path>
+                        </svg>
+                    </div>
+
+                    <!-- Buttons -->
+                    <div class="button-container">
+                        <button type="submit" class="btn btn-search">Google Search</button>
+                        <button type="button" class="btn btn-lucky">I'm Feeling Lucky</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Language Settings -->
+            <div class="language-settings">
+                <span>Google offered in: 
+                    <a href="#en">English</a>
+                    <a href="#es">Español</a>
+                    <a href="#fr">Français</a>
+                    <a href="#de">Deutsch</a>
+                </span>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-section">
+                <span>United States</span>
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <a href="#carbon">Carbon neutral since 2007</a>
+                </div>
+                <div class="footer-column">
+                    <a href="#privacy">Privacy</a>
+                    <a href="#terms">Terms</a>
+                    <a href="#settings">Settings</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Search Results Modal -->
+    <div id="resultsModal" class="modal hidden">
+        <div class="modal-content">
+            <button class="close-btn" onclick="closeResults()">&times;</button>
+            <div class="results-container" id="resultsContainer"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
